@@ -1,1 +1,1 @@
-Welcome to the TomatBot wiki!
+Wiki is a W.I.P.!
